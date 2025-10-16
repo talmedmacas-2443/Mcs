@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.macas.raffle.app-debug-71:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.macas.raffle.app-main-73:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.macas.raffle.app-debug-71:/drawable_ic_macas_icon.xml.flat",
+        "source": "com.macas.raffle.app-main-73:/drawable/ic_macas_icon.xml"
+    }
+]
